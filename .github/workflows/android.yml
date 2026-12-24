@@ -35,7 +35,7 @@ jobs:
       - name: Extract Android project
         run: |
           mkdir buildsrc
-          unzip -q MyMoney_2.0_Android_Project.zip -d buildsrc
+          unzip -q MyMoneyAndroid_Project.zip -d buildsrc
           echo "Extracted project:"
           find buildsrc -maxdepth 4 -type f
 
